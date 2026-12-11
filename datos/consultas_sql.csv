@@ -1,0 +1,13 @@
+Folio_ID,Temperatura_C,Nivel_Dolor_1_10,Prioridad_Triaje
+URG-001,36.6,2,Verde
+URG-002,36.8,1,Consulta General
+URG-003,36.5,2,Verde
+URG-004,36.7,3,Leve
+URG-005,39.5,9,Rojo
+URG-006,40.0,10,Emergencia
+URG-007,39.2,8,Rojo
+URG-008,39.8,9,Emergencia
+URG-009,37.8,5,Amarillo
+URG-010,38.0,6,Observación
+URG-011,37.7,5,Amarillo
+URG-012,38.1,6,Observación

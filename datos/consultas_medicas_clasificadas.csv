@@ -1,0 +1,13 @@
+Folio_ID,Temperatura_C,Nivel_Dolor_1_10,Prioridad_Triaje,Segmento,Nivel_Urgencia,Recomendacion
+URG-001,36.6,2,Verde,1,Urgencia Baja (Verde),Consulta general / Atención ambulatoria estándar
+URG-002,36.8,1,Consulta General,1,Urgencia Baja (Verde),Consulta general / Atención ambulatoria estándar
+URG-003,36.5,2,Verde,1,Urgencia Baja (Verde),Consulta general / Atención ambulatoria estándar
+URG-004,36.7,3,Leve,1,Urgencia Baja (Verde),Consulta general / Atención ambulatoria estándar
+URG-005,39.5,9,Rojo,0,Urgencia Alta (Rojo),Atención inmediata en sala de choque / Emergencia
+URG-006,40.0,10,Emergencia,0,Urgencia Alta (Rojo),Atención inmediata en sala de choque / Emergencia
+URG-007,39.2,8,Rojo,0,Urgencia Alta (Rojo),Atención inmediata en sala de choque / Emergencia
+URG-008,39.8,9,Emergencia,0,Urgencia Alta (Rojo),Atención inmediata en sala de choque / Emergencia
+URG-009,37.8,5,Amarillo,2,Urgencia Media (Amarillo),Pasar a observación y monitorear signos vitales
+URG-010,38.0,6,Observación,2,Urgencia Media (Amarillo),Pasar a observación y monitorear signos vitales
+URG-011,37.7,5,Amarillo,2,Urgencia Media (Amarillo),Pasar a observación y monitorear signos vitales
+URG-012,38.1,6,Observación,2,Urgencia Media (Amarillo),Pasar a observación y monitorear signos vitales
